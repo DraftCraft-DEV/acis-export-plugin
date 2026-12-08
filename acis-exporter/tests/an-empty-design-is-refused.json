@@ -1,0 +1,5 @@
+{
+  "entry": "sat",
+  "design": "empty-design.json",
+  "expect": {"error": "invalid_input", "message": "no visible body"}
+}

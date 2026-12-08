@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "acis-exporter",
+  "name": "ACIS Exporter",
+  "kind": "plugin",
+  "version": "0.1.0",
+  "licence": "Apache-2.0",
+  "min_app_version": "0.54.0",
+  "summary": "Saves a design's exact solids as ACIS files (.sat text, .sab binary).",
+  "description": "README.md",
+  "category": "productivity",
+  "tags": [
+    "acis",
+    "sat",
+    "sab",
+    "b-rep",
+    "solids",
+    "exchange"
+  ],
+  "permissions": [],
+  "files": [
+    {
+      "asset": "acis-exporter.zip",
+      "role": "package"
+    }
+  ]
+}

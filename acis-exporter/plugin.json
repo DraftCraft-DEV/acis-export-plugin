@@ -1,0 +1,55 @@
+{
+  "id": "acis-exporter",
+  "name": "ACIS Exporter",
+  "version": "0.1.0",
+  "description": "Writes the design's exact solids as ACIS: .sat text (format 400) or .sab binary (format 700), one body per solid, in millimetres. Each solid is rebuilt and checked against the design's volume; one it can't rebuild exactly is refused.",
+  "min_host_version": "0.54.0",
+  "updates": {
+    "github": "DraftCraft-DEV/acis-export-plugin"
+  },
+  "capabilities": [
+    "formats@0.2"
+  ],
+  "runtime": {
+    "module": "acis-exporter.wasm",
+    "commands": [
+      "document.inspect",
+      "model.faces",
+      "model.edges",
+      "inspect.measure",
+      "inspect.classify_points"
+    ],
+    "entries": [
+      {
+        "name": "sat",
+        "kind": "exporter",
+        "label": "ACIS text (SAT)",
+        "extensions": [
+          "sat"
+        ],
+        "input_schema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "sab",
+        "kind": "exporter",
+        "label": "ACIS binary (SAB)",
+        "extensions": [
+          "sab"
+        ],
+        "input_schema": {
+          "type": "object",
+          "properties": {}
+        }
+      }
+    ],
+    "limits": {
+      "fuel": 50000000000,
+      "memory_mib": 128,
+      "host_calls": 256,
+      "deadline_ms": 30000
+    }
+  }
+}

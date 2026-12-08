@@ -1,0 +1,5 @@
+{
+  "entry": "sat",
+  "design": "plate-design.json",
+  "expect": {"reply": {"bytes": 8591, "format": "acis-exporter.sat"}}
+}

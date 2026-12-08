@@ -1,0 +1,5 @@
+{
+  "entry": "sab",
+  "design": "pipe-design.json",
+  "expect": {"reply": {"bytes": 2783, "format": "acis-exporter.sab"}}
+}
